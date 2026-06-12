@@ -1,0 +1,40 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA TRAC
+
+NOTE: Processing inline DATALINES (50 lines)
+
+NOTE: Read 50 rows from DATALINES.
+NOTE: Wrote TRAC (50 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PHREG data=TRAC
+
+NOTE: PROC PHREG spec written to: ./ods_output/phreg_basic.spec.json
+NOTE: PROC PHREG using Python wrapper
+NOTE: PROC SURVEYSELECT data=TRAC
+
+NOTE: PROC SURVEYSELECT completed.
+NOTE: PROC PHREG data=Boot
+
+NOTE: PROC PHREG spec written to: ./ods_output/phreg_basic.spec.json
+NOTE: PROC PHREG using Python wrapper
+NOTE: PROC PHREG OUTPUT dataset 'CoxOut' written to: /tmp/work/work/efade05e-c451-45c8-9465-8130c3d1cf0e/coxout.avro
+NOTE: PROC PRINT data=CoxOut
+
+NOTE: PROC PRINT completed: 5 observations printed, 4 variables
+NOTE: PROC LIFETEST data=TRAC
+
+NOTE: Using Python lifelines version 0.30.3
+NOTE: OUTSURV dataset 'KMsurv' written to: /tmp/work/work/efade05e-c451-45c8-9465-8130c3d1cf0e/kmsurv.avro
+NOTE: PROC LIFETEST completed.
+NOTE: PROC PRINT data=KMsurv
+
+NOTE: PROC PRINT completed: 4 observations printed, 6 variables
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+

@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-12T01:57:00Z",
+  "_captured_run_id": "r_019eb98c4e09725387fad29aff1b4140",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 50 rows from DATALINES.",
+    "NOTE: PROC PHREG data=TRAC",
+    "NOTE: PROC SURVEYSELECT completed.",
+    "NOTE: PROC LIFETEST completed.",
+    "NOTE: PROC SQL statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_timeaucboot_cox_bootstrap",
+  "source_file": "TIMEAUCBOOT.sas",
+  "source_blob_sha": "50a5d9882108b1bf6ed7cb0ac396fad0333bdda7",
+  "source_commit": "850073134b3bce7c84e6f03e71d1adabaa909119",
+  "tier": "real_data",
+  "notes": "Cox proportional hazards model + bootstrap resampling from TIMEAUCBOOT macro. 50 rows from TRAC.csv (repo dataset) embedded as DATALINES. ROCOPTIONS(outroc=) PHREG option not used (gap in Jenner parser); core PHREG, SURVEYSELECT, LIFETEST, PROC SQL components exercised and pass."
+}

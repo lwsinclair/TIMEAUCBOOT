@@ -1,0 +1,53 @@
+        The PHREG Procedure        
+
+Criterion                     Value
+----------------------  -----------
+Number of Observations           50
+Number of Events                  8
+-2 LOG L                     54.894
+Convergence Status      0 Converged
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio      6.5372         4      0.1625
+Wald                  6.6207         4      0.1573
+Score (Log-Rank)      8.1110         4      0.0876
+
+                                     Analysis of Maximum Likelihood Estimates                                     
+
+Parameter           DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio  95% Lower CL  95% Upper CL
+------------  --------  --------  --------------  ----------  ----------  ------------  ------------  ------------
+AGE_GRP_2            1  -0.09106         1.09918      0.0069      0.9340         0.913         0.106         7.872
+AGE_GRP_3            1   0.93149         1.41685      0.4322      0.5109         2.538         0.158        40.791
+REC_SF36_AVG         1  -0.03050         0.01315      5.3754      0.0204         0.970         0.945         0.995
+REC_ISMALE_1         1   0.11748         0.90946      0.0167      0.8972         1.125         0.189         6.686
+
+                                     Bootstrap Cox Linear Predictor (first 5 rows)                                      
+
+REPLICATE  FOLLOW_TIME  EVENT             XB
+        1          259      1  -2.3799118609
+        1          259      1  -2.3799118609
+        1           40      1  -2.9577615139
+        1          185      0  -3.4512001845
+        1          185      0  -3.4512001845
+
+... 95 more observations (showing 5 of 100)
+
+                                    Kaplan-Meier Survival Estimates (first 10 rows)                                     
+
+FOLLOW_TIME  SURVIVAL  SDF_STDERR  SDF_LCL  SDF_UCL  _CENSOR_
+          7       0.9      0.0424   0.7763   0.9571         0
+         40      0.88       0.046   0.7522   0.9442         0
+        141     0.859      0.0494   0.7268   0.9302         0
+        259    0.8358      0.0532   0.6978   0.9145         0
+
+                                    Kaplan-Meier Survival Estimates (first 10 rows)                                     
+
+Replicate  N_obs
+---------  -----
+      1.0     50
+      2.0     50
+      3.0     50
+
